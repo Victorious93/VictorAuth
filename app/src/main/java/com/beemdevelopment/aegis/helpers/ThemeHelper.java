@@ -49,7 +49,8 @@ public class ThemeHelper {
             if (currentNightMode == Configuration.UI_MODE_NIGHT_YES) {
                 theme = theme == Theme.SYSTEM_AMOLED ? Theme.AMOLED : Theme.DARK;
             } else {
-                theme = Theme.LIGHT;
+                // VictorAuth: never fall back to the light (white) theme.
+                theme = Theme.DARK;
             }
         }
 

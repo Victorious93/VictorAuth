@@ -31,7 +31,7 @@ It is a fork of **[Aegis Authenticator](https://github.com/beemdevelopment/Aegis
 
 Nothing else changed. The vault encryption, key store, password and biometric unlock, backups and importers are the same code as upstream Aegis. The Java package names are still `com.beemdevelopment.aegis` on purpose, so pulling in upstream updates stays easy.
 
-You can still pick Light, Dark, AMOLED or the system theme in **Settings > Appearance**.
+VictorAuth has no light theme. You can pick Dark (default), AMOLED, System or System (AMOLED) in **Settings > Appearance**. A stored Light choice is treated as Dark, and the System themes always use Dark or AMOLED, never a white background. Only English text ships; the other translations were removed.
 
 ## Features (from Aegis)
 
