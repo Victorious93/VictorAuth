@@ -47,17 +47,17 @@ public class AppearancePreferencesFragment extends PreferencesFragment {
             return true;
         });
 
-        int currentTheme = _prefs.getCurrentTheme().ordinal();
+        int currentTheme = themeChoiceIndex(_prefs.getCurrentTheme());
         Preference darkModePreference = requirePreference("pref_dark_mode");
         darkModePreference.setSummary(String.format("%s: %s", getString(R.string.selected), getResources().getStringArray(R.array.theme_titles)[currentTheme]));
         darkModePreference.setOnPreferenceClickListener(preference -> {
-            int currentTheme1 = _prefs.getCurrentTheme().ordinal();
+            int currentTheme1 = themeChoiceIndex(_prefs.getCurrentTheme());
 
             Dialogs.showSecureDialog(new MaterialAlertDialogBuilder(requireContext())
                     .setTitle(R.string.choose_theme)
                     .setSingleChoiceItems(R.array.theme_titles, currentTheme1, (dialog, which) -> {
                         int i = ((AlertDialog) dialog).getListView().getCheckedItemPosition();
-                        _prefs.setCurrentTheme(Theme.fromInteger(i));
+                        _prefs.setCurrentTheme(themeFromChoice(i));
 
                         dialog.dismiss();
 
@@ -181,5 +181,24 @@ public class AppearancePreferencesFragment extends PreferencesFragment {
         } else {
             _currentAccountNamePositionPreference.setSummary(String.format("%s: %s", getString(R.string.selected), getResources().getStringArray(R.array.account_name_position_titles)[_prefs.getAccountNamePosition().ordinal()]));
         }
+    }
+
+    // VictorAuth: the picker lists Dark, AMOLED, System, System (AMOLED). Light is not offered.
+    private static final Theme[] THEME_CHOICES = { Theme.DARK, Theme.AMOLED, Theme.SYSTEM, Theme.SYSTEM_AMOLED };
+
+    private static int themeChoiceIndex(Theme theme) {
+        for (int i = 0; i < THEME_CHOICES.length; i++) {
+            if (THEME_CHOICES[i] == theme) {
+                return i;
+            }
+        }
+        return 0;
+    }
+
+    private static Theme themeFromChoice(int index) {
+        if (index < 0 || index >= THEME_CHOICES.length) {
+            return Theme.DARK;
+        }
+        return THEME_CHOICES[index];
     }
 }
