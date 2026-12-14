@@ -1,7 +1,8 @@
 <resources>
-    <style name="Theme.Aegis.Launch" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Theme.Aegis.Launch" parent="Theme.Material3.Dark.NoActionBar">
         <!-- colorPrimary in the root theme sets the task description color (seen in task switcher) -->
-        <item name="colorPrimary">@color/md_theme_light_primary</item>
+        <item name="colorPrimary">@color/md_theme_dark_primary</item>
+        <item name="android:windowBackground">@color/md_theme_dark_background</item>
         <item name="android:windowDrawsSystemBarBackgrounds">true</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
     </style>
@@ -160,9 +161,9 @@
         <item name="colorSurfaceContainerLowest">#000000</item>
         <item name="colorSurfaceDim">#000000</item>
         <item name="colorSurfaceBright">#000000</item>
-        <item name="colorCode">@android:color/white</item>
+        <item name="colorCode">@color/md_theme_dark_primary</item>
         <item name="colorCodeHidden">#2F2F2F</item>
-        <item name="colorProgressbar">@android:color/white</item>
+        <item name="colorProgressbar">@color/md_theme_dark_primary</item>
     </style>
 
     <style name="ThemeOverlay.Aegis.Dynamic.Dark" parent="ThemeOverlay.Material3.DynamicColors.Dark">
@@ -181,9 +182,9 @@
         <item name="colorSurfaceContainerLowest">#000000</item>
         <item name="colorSurfaceDim">#000000</item>
         <item name="colorSurfaceBright">#000000</item>
-        <item name="colorCode">@android:color/white</item>
+        <item name="colorCode">@color/md_theme_dark_primary</item>
         <item name="colorCodeHidden">#2F2F2F</item>
-        <item name="colorProgressbar">@android:color/white</item>
+        <item name="colorProgressbar">@color/md_theme_dark_primary</item>
     </style>
 
     <style name="Theme.Aegis.Light" parent="Base.Theme.Aegis.Light">

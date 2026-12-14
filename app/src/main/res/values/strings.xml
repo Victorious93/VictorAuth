@@ -1,6 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <string name="app_name" translatable="false">Aegis</string>
-    <string name="app_name_full" translatable="false">Aegis Authenticator</string>
+    <string name="app_name" translatable="false">VictorAuth</string>
+    <string name="app_name_full" translatable="false">VictorAuth</string>
     <string name="org_name_full" translatable="false">Beem Development</string>
     <string name="action_settings">Settings</string>
     <string name="action_about">About</string>
@@ -261,9 +261,9 @@
     <string name="saving_profile_error">Error saving profile</string>
     <string name="saving_assign_icons_error">Error assigning icons</string>
     <string name="welcome">Welcome</string>
-    <string name="app_description">Aegis is a free, secure and open source 2FA app</string>
+    <string name="app_description">VictorAuth is a free, secure and open source 2FA app by Victorious, built on Aegis</string>
     <string name="setup_completed">Setup completed</string>
-    <string name="setup_completed_description">Aegis has been set up and is ready to go.</string>
+    <string name="setup_completed_description">VictorAuth has been set up and is ready to go.</string>
     <string name="vault_not_found">Vault not found, starting setup…</string>
     <string name="copied">Copied</string>
     <string name="errors_copied">Errors copied to the clipboard</string>
@@ -443,7 +443,7 @@
     <string name="github" translatable="false">GitHub</string>
     <string name="github_description">Source code, issues and information</string>
     <string name="license">License</string>
-    <string name="license_description">Aegis Authenticator is licensed under GPLv3</string>
+    <string name="license_description">VictorAuth is based on Aegis Authenticator and is licensed under GPLv3</string>
     <string name="third_party_licenses">Third-party licenses</string>
     <string name="third_party_licenses_description">Licenses of the third-party libraries Aegis uses</string>
     <string name="author_alex" translatable="false">Alexander Bakker</string>

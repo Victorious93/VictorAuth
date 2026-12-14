@@ -241,7 +241,7 @@ public class Preferences {
     }
 
     public Theme getCurrentTheme() {
-        return Theme.fromInteger(_prefs.getInt("pref_current_theme", Theme.SYSTEM.ordinal()));
+        return Theme.fromInteger(_prefs.getInt("pref_current_theme", Theme.DARK.ordinal()));
     }
 
     public void setCurrentTheme(Theme theme) {
